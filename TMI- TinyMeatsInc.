@@ -1,0 +1,259 @@
+/* Global Theme */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+header {
+    background: #C8102E; /* Hotdog red */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #FFD100; /* Hotdog yellow */
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #222;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background: url('hotdog-bg.jpg') center/cover no-repeat;
+    padding: 120px 20px;
+    text-align: center;
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px #000;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.item-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    border: 2px solid #FFD100;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+footer {
+    background: #C8102E;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TMI – Tiny Meats Incorporated</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TMI — Tiny Meats Incorporated</h1>
+    <p>Home of the legendary Tiny Meats™ Hotdogs</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Food Menu</a>
+    <a href="merch.html">Merchandise</a>
+    <a href="about.html">About</a>
+</nav>
+
+<div class="hero">
+    Taste the tiny difference. Big flavor in every tiny bite.
+</div>
+
+<div class="container">
+    <h2>Welcome to TMI</h2>
+    <p>
+        At Tiny Meats Incorporated, we believe great flavor comes in small packages.  
+        Whether you're craving our signature Tiny Dog™, Loaded Mini Meats, or one of our 
+        limited-edition sauces — we’ve got something unforgettable waiting for you.
+    </p>
+</div>
+
+<footer>
+    © 2025 Tiny Meats Incorporated — All Rights Reserved
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TMI Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TMI Food Menu</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Food Menu</a>
+    <a href="merch.html">Merchandise</a>
+    <a href="about.html">About</a>
+</nav>
+
+<div class="container">
+    <h2>Our Signature Tiny Meats</h2>
+
+    <div class="item-grid">
+
+        <div class="card">
+            <img src="tiny-dog.jpg" alt="Tiny Dog">
+            <h3>Tiny Dog™</h3>
+            <p>Classic mini hotdog with our special smokey seasoning.</p>
+        </div>
+
+        <div class="card">
+            <img src="loaded-tiny.jpg" alt="Loaded Tiny Dog">
+            <h3>Loaded Mini Meats</h3>
+            <p>Topped with cheese, jalapeños, onions, and spicy mustard.</p>
+        </div>
+
+        <div class="card">
+            <img src="bbq-tiny.jpg" alt="BBQ Tiny">
+            <h3>BBQ Tiny</h3>
+            <p>Slow-smoked and served with our sweet-and-spicy BBQ glaze.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Tiny Meats Incorporated
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TMI Merchandise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TMI Merchandise</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Food Menu</a>
+    <a href="merch.html">Merchandise</a>
+    <a href="about.html">About</a>
+</nav>
+
+<div class="container">
+    <h2>Rep the Tiny Meats™ Brand</h2>
+
+    <div class="item-grid">
+        <div class="card">
+            <img src="shirt.jpg" alt="TMI Shirt">
+            <h3>TMI Logo T-Shirt</h3>
+            <p>Comfy cotton tee with the official Tiny Meats logo.</p>
+        </div>
+
+        <div class="card">
+            <img src="hat.jpg" alt="TMI Hat">
+            <h3>TMI Snapback</h3>
+            <p>Bold red-and-yellow logo hat. Adjustable fit.</p>
+        </div>
+
+        <div class="card">
+            <img src="sauce.jpg" alt="Tiny Sauce">
+            <h3>Tiny Sauce™ Pack</h3>
+            <p>Our signature sauces — sweet, spicy, smoky.</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Tiny Meats Incorporated
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About TMI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>About TMI</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Food Menu</a>
+    <a href="merch.html">Merchandise</a>
+    <a href="about.html">About</a>
+</nav>
+
+<div class="container">
+
+    <h2>Our Story</h2>
+    <p>
+        Tiny Meats Incorporated began with one mission:  
+        **deliver massive flavor in the tiniest, cutest hotdogs on Earth.**  
+        From our humble food-cart beginnings to our growing franchise, 
+        TMI continues to innovate in the world of miniature meats.
+    </p>
+
+    <h2>Contact Us</h2>
+    <p>Email: <strong>info@tinymeatsinc.com</strong></p>
+    <p>Phone: <strong>(555) 123-TINY</strong></p>
+</div>
+
+<footer>
+    © 2025 Tiny Meats Incorporated
+</footer>
+
+</body>
+</html>
